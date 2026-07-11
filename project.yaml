@@ -1,0 +1,24 @@
+id: "04"
+slug: software-shape-factor
+name: "Software Shape Factor"
+zh_name: "軟體形狀係數"
+status: concept
+maturity: blueprint
+core_question: "系統介面、信任邊界與依賴表面積是否相對於業務能力過度膨脹？"
+building_concept: "Surface-to-Volume Ratio（表面積與體積比）"
+entities:
+  - Component
+  - Interface
+  - Boundary
+  - Capability
+  - ShapeSnapshot
+metrics:
+  - interface_to_capability_ratio
+  - weighted_attack_surface
+  - runtime_entropy
+  - dependency_density
+  - boundary_crossing_rate
+governance:
+  consequential_decision: human-review-required
+  production_data: prohibited-in-blueprint
+  evidence_provenance: required
